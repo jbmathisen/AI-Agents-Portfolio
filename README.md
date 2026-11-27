@@ -22,7 +22,87 @@
 
 <br>
 
+## Featured
+
+<a href="https://github.com/jbmathisen/simple-spotads"><img src="https://raw.githubusercontent.com/jbmathisen/simple-spotads/main/docs/images/card.gif" width="100%" alt="simple-spotads: AI makes the world, never the brand. Two demo TV spots play in the card: a family queueing for a coffee machine, and a neon storefront with product price cards"></a>
+
+<h3>🎬 simple-spotads</h3>
+
+![Open source](https://img.shields.io/badge/open%20source-1C2BA4?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-1C2BA4?style=flat-square)
+![Any AI model](https://img.shields.io/badge/any%20AI%20model-1C2BA4?style=flat-square)
+![MIT](https://img.shields.io/badge/MIT-1C2BA4?style=flat-square)
+
+I took real retail TV spots apart and rebuilt them as a repeatable Claude Code workflow. You give a story, a product and a voice. Claude writes the brief and shot prompts, renders keyframes, clips, voice and music with any model you plug in, and cuts a frame-exact 15-second spot in HTML. It stops for a yes before anything costs money. The rule that makes it work: AI makes the world, never the brand. Logos, products and prices stay real files layered on top.
+
+[→ GitHub](https://github.com/jbmathisen/simple-spotads) · [→ Demo spots](https://github.com/jbmathisen/simple-spotads#see-it) · [→ How it works](https://github.com/jbmathisen/simple-spotads#how-it-works)
+
+<br>
+
 ## Builds
+
+### AI video and visuals
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>🎬 Briefing AI Visuals</h3>
+
+![Open source](https://img.shields.io/badge/open%20source-1C2BA4?style=flat-square)
+![Agent skill](https://img.shields.io/badge/agent%20skill-1C2BA4?style=flat-square)
+![Higgsfield](https://img.shields.io/badge/Higgsfield-1C2BA4?style=flat-square)
+![opensverige](https://img.shields.io/badge/opensverige-1C2BA4?style=flat-square)
+
+<a href="https://github.com/jbmathisen/opsve-higgsfieldreco"><img src="https://raw.githubusercontent.com/jbmathisen/opsve-higgsfieldreco/main/assets/profile-card.png" width="100%" alt="Think first, generate later. A community skill for Higgsfield in five steps"></a>
+
+A guided chat that gets you ready before you spend credits on Higgsfield. It reads your material, asks only what's missing, and hands over a brief, an art direction, a shot list and a budget. Built for the opensverige community after a member's experiment with Higgsfield, and distilled from Higgsfield's own skills, Impeccable, Taste Skill and Emil Kowalski's work. Public test, feedback welcome.
+
+[→ GitHub](https://github.com/jbmathisen/opsve-higgsfieldreco)
+
+</td>
+<td width="50%" valign="top">
+<h3>🕹️ Character Turnaround Agent</h3>
+
+![MindStudio](https://img.shields.io/badge/MindStudio-1C2BA4?style=flat-square)
+![Top 10 Hackathon](https://img.shields.io/badge/top%2010%20%E2%80%94%20MindStudio%20Hackathon-1C2BA4?style=flat-square)
+
+<a href="https://app.mindstudio.ai/agents/character-turnaround-generator-v102-7e5ea0dd"><img src="images/mindstudio-character-hackathon.png" width="100%" alt="Character Turnaround Agent, input and turnaround sheets"></a>
+
+Generates a full turnaround sheet from one character image: front, back, left, right, portrait. Routes by art style, builds angle-specific prompts, runs identity checks between views. Avg <$0.70, ~3 min.
+
+[→ Try it](https://app.mindstudio.ai/agents/character-turnaround-generator-v102-7e5ea0dd)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📺 Talking Head</h3>
+
+![Python](https://img.shields.io/badge/Python-1C2BA4?style=flat-square)
+![Alpha 1](https://img.shields.io/badge/alpha%201-1C2BA4?style=flat-square)
+
+<img src="images/talking-head.png" width="100%" alt="Talking Head, pixel avatar frames in brand blue">
+
+Voice-reactive pixel avatar for explanation videos. Five photos become a sprite set; the voice track drives mouth shapes and blinks, rendered as a codec-style overlay in brand blue. Alpha 1: works end to end, still rough at the edges.
+
+*Link on request*
+
+</td>
+<td width="50%" valign="top">
+<h3>🛠️ Visual Tools</h3>
+
+![Browser](https://img.shields.io/badge/browser-1C2BA4?style=flat-square)
+![SVG](https://img.shields.io/badge/SVG-1C2BA4?style=flat-square)
+
+Four small browser tools for graphic work. AH.Grid does Hofmann-style string letterforms, Motif composes patterns, SVG Creator draws tile shapes, and Etchr runs photo effects.
+
+[→ namepending.se/tools](https://namepending.se/tools/)
+
+</td>
+</tr>
+</table>
+
+### Tools for work
 
 <table width="100%">
 <tr>
@@ -57,43 +137,35 @@ Windows 11 meeting transcription that records, identifies speakers, and routes s
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🖼️ Stockholm Tech Portrait Agent</h3>
+<h3>✍️ Writing Companion</h3>
 
-![MindStudio](https://img.shields.io/badge/MindStudio-1C2BA4?style=flat-square)
-![Stripe](https://img.shields.io/badge/Stripe-1C2BA4?style=flat-square)
-![Proof of concept](https://img.shields.io/badge/proof%20of%20concept-1C2BA4?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-1C2BA4?style=flat-square)
+![Adaptive voice](https://img.shields.io/badge/adaptive%20voice-1C2BA4?style=flat-square)
 
-Upload a photo, pick a hex code. The agent reads the color's warmth, determines styling direction, and generates a photorealistic studio portrait. Stripe handles payment before anything runs.
+An adaptive writing companion, built through reactions rather than instructions. Claude plays options like a band; the writer listens like a producer and calls each line alive, stale or "not me". Every reaction is logged. When a pattern repeats, it's proposed as a rule in a personal voice profile, so each new text starts closer to how that person actually sounds. Anti-slop checks run last, once the material and angle are right.
 
 *Link on request*
 
 </td>
 <td width="50%" valign="top">
-<h3>🎨 Batch Creative Workflow</h3>
+<h3>🏃 Devsprinter</h3>
 
-![MindStudio](https://img.shields.io/badge/MindStudio-1C2BA4?style=flat-square)
-![Agentic](https://img.shields.io/badge/agentic-1C2BA4?style=flat-square)
+![WIP](https://img.shields.io/badge/WIP-1C2BA4?style=flat-square)
+![Claude Code hooks](https://img.shields.io/badge/Claude%20Code%20hooks-1C2BA4?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-1C2BA4?style=flat-square)
 
-Takes a master prompt, a reference image, and a list of subjects, then generates a full visual set from a single config. Runs 10+ prompt variations across 10+ models before committing.
+When several people and AI agents share a sprint, nobody can see who is working on what or how far along it is. The idea is to use the agent's own work plan as the signal. Each time the plan changes, a small progress update goes to GitHub, so ownership and honest progress show up where the team already works. Anyone not using it notices nothing.
 
-*Link on request*
+*Work in progress*
 
 </td>
 </tr>
+</table>
+
+### For kids and family
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-<h3>🕹️ Character Turnaround Agent</h3>
-
-![MindStudio](https://img.shields.io/badge/MindStudio-1C2BA4?style=flat-square)
-![Top 10 Hackathon](https://img.shields.io/badge/top%2010%20%E2%80%94%20MindStudio%20Hackathon-1C2BA4?style=flat-square)
-
-<a href="https://app.mindstudio.ai/agents/character-turnaround-generator-v102-7e5ea0dd"><img src="images/mindstudio-character-hackathon.png" width="100%" alt="Character Turnaround Agent, input and turnaround sheets"></a>
-
-Generates a full turnaround sheet from one character image: front, back, left, right, portrait. Routes by art style, builds angle-specific prompts, runs identity checks between views. Avg <$0.70, ~3 min.
-
-[→ Try it](https://app.mindstudio.ai/agents/character-turnaround-generator-v102-7e5ea0dd)
-
-</td>
 <td width="50%" valign="top">
 <h3>🃏 Pictocards</h3>
 
@@ -107,19 +179,6 @@ Generates a full turnaround sheet from one character image: front, back, left, r
 Flashcard app for children learning first words. Deck-based model, one account across App Store, Google Play, and web. Built iteratively with Claude. Designed to eventually support children with ASD.
 
 [→ pictocards.app](https://pictocards.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>✍️ AI Blog Generator</h3>
-
-![MindStudio](https://img.shields.io/badge/MindStudio-1C2BA4?style=flat-square)
-![Workflow design](https://img.shields.io/badge/workflow%20design-1C2BA4?style=flat-square)
-
-Post generator built into a Norwegian freelancer platform. Topic, audience, length, tone — brief to publish-ready in minutes. I handled agent design and workflow.
-
-*Link on request*
 
 </td>
 <td width="50%" valign="top">
@@ -167,77 +226,15 @@ Six games inside the diary: chess, checkers, tic-tac-toe, five in a row, memory 
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<h3>📺 Talking Head</h3>
-
-![Python](https://img.shields.io/badge/Python-1C2BA4?style=flat-square)
-![Alpha 1](https://img.shields.io/badge/alpha%201-1C2BA4?style=flat-square)
-
-<img src="images/talking-head.png" width="100%" alt="Talking Head, pixel avatar frames in brand blue">
-
-Voice-reactive pixel avatar for explanation videos. Five photos become a sprite set; the voice track drives mouth shapes and blinks, rendered as a codec-style overlay in brand blue. Alpha 1: works end to end, still rough at the edges.
-
-*Link on request*
-
-</td>
-<td width="50%" valign="top">
-<h3>✍️ Writing Companion</h3>
-
-![Claude Code](https://img.shields.io/badge/Claude%20Code-1C2BA4?style=flat-square)
-![Adaptive voice](https://img.shields.io/badge/adaptive%20voice-1C2BA4?style=flat-square)
-
-An adaptive writing companion, built through reactions rather than instructions. Claude plays options like a band; the writer listens like a producer and calls each line alive, stale or "not me". Every reaction is logged. When a pattern repeats, it's proposed as a rule in a personal voice profile, so each new text starts closer to how that person actually sounds. Anti-slop checks run last, once the material and angle are right.
-
-*Link on request*
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🏃 Devsprinter</h3>
-
-![WIP](https://img.shields.io/badge/WIP-1C2BA4?style=flat-square)
-![Claude Code hooks](https://img.shields.io/badge/Claude%20Code%20hooks-1C2BA4?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-1C2BA4?style=flat-square)
-
-When several people and AI agents share a sprint, nobody can see who is working on what or how far along it is. The idea is to use the agent's own work plan as the signal. Each time the plan changes, a small progress update goes to GitHub, so ownership and honest progress show up where the team already works. Anyone not using it notices nothing.
-
-*Work in progress*
-
-</td>
-<td width="50%" valign="top">
-<h3>🛠️ Visual Tools</h3>
-
-![Browser](https://img.shields.io/badge/browser-1C2BA4?style=flat-square)
-![SVG](https://img.shields.io/badge/SVG-1C2BA4?style=flat-square)
-
-Four small browser tools for graphic work. AH.Grid does Hofmann-style string letterforms, Motif composes patterns, SVG Creator draws tile shapes, and Etchr runs photo effects.
-
-[→ namepending.se/tools](https://namepending.se/tools/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🎬 Briefing AI Visuals</h3>
-
-![Open source](https://img.shields.io/badge/open%20source-1C2BA4?style=flat-square)
-![Agent skill](https://img.shields.io/badge/agent%20skill-1C2BA4?style=flat-square)
-![Higgsfield](https://img.shields.io/badge/Higgsfield-1C2BA4?style=flat-square)
-![opensverige](https://img.shields.io/badge/opensverige-1C2BA4?style=flat-square)
-
-<a href="https://github.com/jbmathisen/opsve-higgsfieldreco"><img src="https://raw.githubusercontent.com/jbmathisen/opsve-higgsfieldreco/main/assets/profile-card.png" width="100%" alt="Think first, generate later. A community skill for Higgsfield in five steps"></a>
-
-A guided chat that gets you ready before you spend credits on Higgsfield. It reads your material, asks only what's missing, and hands over a brief, an art direction, a shot list and a budget. Built for the opensverige community after a member's experiment with Higgsfield, and distilled from Higgsfield's own skills, Impeccable, Taste Skill and Emil Kowalski's work. Public test, feedback welcome.
-
-[→ GitHub](https://github.com/jbmathisen/opsve-higgsfieldreco)
-
-</td>
-<td width="50%" valign="top">
-</td>
-</tr>
 </table>
+
+### Agent work <sub>(MindStudio, links on request)</sub>
+
+| | Build | What it does |
+|---|---|---|
+| 🖼️ | **Stockholm Tech Portrait Agent** | Upload a photo, pick a hex code. The agent reads the color's warmth, determines styling direction, and generates a photorealistic studio portrait. Stripe handles payment before anything runs. |
+| 🎨 | **Batch Creative Workflow** | Takes a master prompt, a reference image, and a list of subjects, then generates a full visual set from a single config. Runs 10+ prompt variations across 10+ models before committing. |
+| ✍️ | **AI Blog Generator** | Post generator built into a Norwegian freelancer platform. Topic, audience, length, tone — brief to publish-ready in minutes. I handled agent design and workflow. |
 
 <br>
 
